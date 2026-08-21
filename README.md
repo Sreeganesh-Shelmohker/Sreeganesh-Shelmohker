@@ -1,4 +1,4 @@
-# Hi, I'm Thomas 👋
+# Hi, I'm SreeGanesh Shelmohker 👋
 
 ### CSE Student | Aspiring AI/ML Engineer
 
