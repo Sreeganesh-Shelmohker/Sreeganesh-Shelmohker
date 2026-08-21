@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Thomas 👋
 
-<!--
-**Sreeganesh-Shelmohker/Sreeganesh-Shelmohker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+**About Me**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Computer Science student focused on **AI/ML**
+* Python developer building a strong foundation in **Data Science**
+* Currently working through **Machine Learning → Deep Learning → Generative AI**
+* I like learning by **building and practicing**, not just watching tutorials
+
+**Current Focus**
+
+* Strengthening Python & OOP
+* NumPy & Pandas
+* Data Visualization
+* Mathematics & Statistics for ML
+* Machine Learning
+* Building practical AI/ML projects
+
+**Skills**
+
+* Python
+* NumPy
+* Pandas
+* SQL (Basics)
+* HTML & CSS
+* Flask (Basics)
+* R
+* Git & GitHub
+
+**Currently Learning**
+
+* Machine Learning
+* Data Science
+* Deep Learning
+* Generative AI
+
+**Goal**
+
+Build strong AI/ML fundamentals, create meaningful projects, and eventually work as an **AI/ML Engineer**.
+
+Always learning. Always building. 🚀
