@@ -39,7 +39,7 @@ I mainly work with Python and enjoy learning by **practicing, building projects,
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,r,sql" />
+  <img src="https://skillicons.dev/icons?i=python,r,sql,c" />
 </p>
 
 ### Data & AI/ML
@@ -48,21 +48,17 @@ I mainly work with Python and enjoy learning by **practicing, building projects,
   <img src="https://skillicons.dev/icons?i=numpy,pandas" />
 </p>
 
-### Development Tools
+### Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,flask,html,css" />
+  <img src="https://skillicons.dev/icons?i=flask,html,css" />
 </p>
 
----
-
-## 📊 GitHub Stats
+### Tools Environment
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&rank_icon=github" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" height="170" />
+  <img src = "https://skillicons.dev/icons?i=git,github,vscode,bash,linux" />
 </p>
-
 ---
 
 ## 🚀 Goal
