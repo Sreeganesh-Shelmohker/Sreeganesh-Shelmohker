@@ -39,7 +39,7 @@ I mainly work with Python and enjoy learning by **practicing, building projects,
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,r,mysql,c" />
+  <img src="https://skillicons.dev/icons?i=python,r,c" />
 </p>
 
 ### Development
