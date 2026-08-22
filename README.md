@@ -39,17 +39,10 @@ I mainly work with Python and enjoy learning by **practicing, building projects,
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,r,sql,c" />
-</p>
-
-### Data & AI/ML
-
-<p>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas" />
+  <img src="https://skillicons.dev/icons?i=python,r,mysql,c" />
 </p>
 
 ### Development
-
 <p>
   <img src="https://skillicons.dev/icons?i=flask,html,css" />
 </p>
